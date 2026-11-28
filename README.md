@@ -1,6 +1,6 @@
 **Hey, I'm Emirhan** 👋
 
-I'm a iOS & Software Engineer based in Istanbul, Turkey.
+I'm a iOS & Software Engineer based in Turkey.
 
 [My personal website &rarr;](https://eemirhanzeyrek.github.io/)<br>
 [LinkedIn &rarr;](https://www.linkedin.com/in/eemirhanzeyrek/)<br>
